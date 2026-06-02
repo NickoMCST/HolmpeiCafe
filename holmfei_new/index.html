@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Holmpei Café — Toronto, Canada</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,600&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Inline shake keyframe (used by JS) -->
+  <style>
+    @keyframes shakeBtn {
+      0%,100% { transform: translateX(0); }
+      20%      { transform: translateX(-6px); }
+      40%      { transform: translateX(6px); }
+      60%      { transform: translateX(-4px); }
+      80%      { transform: translateX(4px); }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════
+     SPLASH SCREEN
+══════════════════════════════════════ -->
+<div id="page-loader">
+
+  <!-- Full-bleed background photo -->
+  <div class="splash-photo">
+    <img src="C:\Users\User\Desktop\NICKO_ANDES\HOLM_FEI OFFICIAL\holmfei_new\rsz_gemini_generated_image_ad5ojdad5ojdad5o.png" alt="Holmpei Café" id="loader-img">
+  </div>
+
+  <!-- Dark gradient overlay -->
+  <div class="splash-overlay"></div>
+
+  <!-- Floating content -->
+  <div class="splash-content">
+
+    <!-- Top label -->
+    <div class="splash-eyebrow">Est. Toronto, Canada · 122 Dundas Street West</div>
+
+    <!-- Big name -->
+    <h1 class="splash-name">Holmpei<br><em>Café Bistro</em></h1>
+
+    <!-- Tagline -->
+    <p class="splash-tagline">Where every cup tells a story</p>
+
+    <!-- Divider line -->
+    <div class="splash-line"></div>
+
+    <!-- Click to enter button -->
+    <button class="splash-enter-btn" id="splash-enter-btn" onclick="enterSite()">
+      <span class="splash-btn-text">Enter</span>
+      <span class="splash-btn-arrow">→</span>
+    </button>
+
+    <!-- Sub label -->
+    <p class="splash-sub">Specialty Coffee · Cocktails · Brunch · Dinner</p>
+
+  </div>
+
+</div>
+
+<!-- ══════════════════════════════════════
+     NAV
+══════════════════════════════════════ -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo">
+      <img id="nav-logo-img" src="" alt="Homlpei Café">
+      <span>Homlpei Café</span>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#appointment">Reservations</a></li>
+      <li><a href="#appointment" class="nav-cta">Book a Table</a></li>
+    </ul>
+
+    <!-- Mobile hamburger -->
+    <button class="hamburger" id="hamburger-btn" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <!-- Mobile menu drawer -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#menu">Menu</a>
+    <a href="#about">About</a>
+    <a href="#appointment">Reservations</a>
+    <a href="#appointment" class="mobile-cta">Book a Table</a>
+  </div>
+</nav>
+
+
+<!-- ══════════════════════════════════════
+     HERO
+══════════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-noise"></div>
+
+  <!-- Decorative floating circles (from Kusina) -->
+  <div class="hero-deco-circles">
+    <div class="deco-circle dc1"></div>
+    <div class="deco-circle dc2"></div>
+    <div class="deco-circle dc3"></div>
+  </div>
+
+  <div class="hero-content">
+    <!-- Hero badge (from Kusina) -->
+    <div class="hero-badge reveal">
+      <span class="badge-dot"></span>
+      Specialty Coffee · Cocktails · Brunch · Dinner
+    </div>
+
+    <p class="hero-eyebrow">Est. 122 Dundas Street West, Toronto</p>
+    <h1 class="hero-title">Where every<br>cup tells <em>a story</em></h1>
+    <p class="hero-sub">Homlpei Café is a sanctuary of slow mornings, thoughtful pairings, and the quiet pleasure of being present. Come as you are.</p>
+
+    <div class="hero-actions">
+      <a href="#menu" class="btn-primary">Explore Menu</a>
+      <a href="#appointment" class="btn-ghost">Reserve a Table</a>
+    </div>
+
+    <!-- Hero stats (from Kusina) -->
+    <div class="hero-stats reveal">
+      <div class="hero-stat">
+        <span class="hero-stat-num">4<sup>+</sup></span>
+        <span class="hero-stat-label">Years Open</span>
+      </div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat">
+        <span class="hero-stat-num">32</span>
+        <span class="hero-stat-label">Menu Items</span>
+      </div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat">
+        <span class="hero-stat-num">100%</span>
+        <span class="hero-stat-label">Local Beans</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="hero-logo-wrap">
+      <!-- Decorative spinning rings (from Kusina) -->
+      <div class="logo-ring lr1"></div>
+      <div class="logo-ring lr2"></div>
+      <img id="hero-logo-img" src="" alt="Homlpei Café">
+    </div>
+
+  </div>
+
+  <!-- Scroll hint (from Kusina) -->
+  <div class="hero-scroll-hint">
+    <span>Scroll to explore</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     MARQUEE STRIP (from Kusina)
+══════════════════════════════════════ -->
+<div class="marquee-strip">
+  <div class="marquee-track">
+    <span>Specialty Coffee</span><span class="mdot">✦</span>
+    <span>Cocktails</span><span class="mdot">✦</span>
+    <span>Brunch</span><span class="mdot">✦</span>
+    <span>Dinner</span><span class="mdot">✦</span>
+    <span>Pastries</span><span class="mdot">✦</span>
+    <span>Reservations</span><span class="mdot">✦</span>
+    <span>Live Music</span><span class="mdot">✦</span>
+    <span>Toronto's Finest</span><span class="mdot">✦</span>
+    <span>Specialty Coffee</span><span class="mdot">✦</span>
+    <span>Cocktails</span><span class="mdot">✦</span>
+    <span>Brunch</span><span class="mdot">✦</span>
+    <span>Dinner</span><span class="mdot">✦</span>
+    <span>Pastries</span><span class="mdot">✦</span>
+    <span>Reservations</span><span class="mdot">✦</span>
+    <span>Live Music</span><span class="mdot">✦</span>
+    <span>Toronto's Finest</span><span class="mdot">✦</span>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════
+     WHY CHOOSE US (from Kusina design)
+══════════════════════════════════════ -->
+<section id="why">
+  <div class="why-container">
+    <div class="section-label reveal">Why Homlpei</div>
+    <h2 class="section-title reveal delay-1">
+      More Than a Coffee Shop —<br><em>It's a Ritual</em>
+    </h2>
+    <div class="why-grid">
+      <div class="why-card reveal delay-1">
+        <div class="why-icon">☕</div>
+        <h3>Thoughtful Sourcing</h3>
+        <p>Every bean we use is handpicked from local Canadian roasters who share our commitment to quality and sustainability.</p>
+      </div>
+      <div class="why-card reveal delay-2">
+        <div class="why-icon">🌿</div>
+        <h3>Seasonal Menu</h3>
+        <p>Our kitchen changes with the seasons, keeping flavors fresh, ingredients local, and every visit a new experience.</p>
+      </div>
+      <div class="why-card reveal delay-3">
+        <div class="why-icon">🎵</div>
+        <h3>The Right Atmosphere</h3>
+        <p>Curated playlists, warm lighting, and spaces designed for both solitary focus and lively conversation.</p>
+      </div>
+      <div class="why-card reveal delay-4">
+        <div class="why-icon">🍷</div>
+        <h3>Craft Cocktails</h3>
+        <p>Our bar program brings the same intentional craft as our coffee — unique pairings, honest ingredients, no shortcuts.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     MENU
+══════════════════════════════════════ -->
+<section id="menu">
+  <div class="reveal">
+    <p class="section-label">What we serve</p>
+    <h2 class="section-title">Our Menu</h2>
+    <div class="divider"></div>
+  </div>
+
+  <div class="menu-tabs reveal">
+    <button class="tab-btn active" data-tab="coffee"   onclick="switchTab('coffee')">Coffee &amp; Drinks</button>
+    <button class="tab-btn"        data-tab="food"     onclick="switchTab('food')">Food</button>
+    <button class="tab-btn"        data-tab="pastries" onclick="switchTab('pastries')">Pastries</button>
+    <button class="tab-btn"        data-tab="specials" onclick="switchTab('specials')">Specials</button>
+  </div>
+
+  <div id="menu-grid" class="menu-grid reveal"></div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     ABOUT
+══════════════════════════════════════ -->
+<section id="about">
+  <div class="about-img-grid reveal">
+    <div class="about-img-block" id="about-img-1">
+      <span class="placeholder-icon">☕</span>
+    </div>
+    <div class="about-img-block" id="about-img-2">
+      <span class="placeholder-icon">🌿</span>
+    </div>
+    <div class="about-img-block" id="about-img-3">
+      <span class="placeholder-icon">🍰</span>
+    </div>
+  </div>
+
+  <div class="about-text reveal">
+    <p class="section-label">Our story</p>
+    <h2 class="section-title">A place to breathe, sip &amp; stay.</h2>
+    <div class="divider"></div>
+    <p>Born from a love of deliberate mornings and honest ingredients, Homlpei Café is more than a coffee shop — it is a ritual. We source our beans with care, craft each drink with intention, and design every corner to invite you to slow down.</p>
+    <p>Our team believes that the best conversations happen over a good cup, and that comfort is its own kind of elegance. Whether you're here for an hour or an afternoon, we're glad you're here.</p>
+    <div class="about-stats">
+      <div class="stat-item">
+        <span class="stat-num">4+</span>
+        <span class="stat-label">Years open</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">32</span>
+        <span class="stat-label">Menu items</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">100%</span>
+        <span class="stat-label">Local beans</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     APPOINTMENT / RESERVATION
+══════════════════════════════════════ -->
+<section id="appointment">
+  <div class="appt-layout">
+
+    <div class="appt-info reveal">
+      <p class="section-label">Book a visit</p>
+      <h2 class="section-title">Reserve Your Table</h2>
+      <div class="divider"></div>
+      <p>Planning a gathering, a date, or a quiet solo morning? Secure your spot and we'll have everything ready for you upon arrival.</p>
+      <p>Walk-ins are always welcome, but reservations ensure the best experience — especially on weekends.</p>
+
+      <div class="appt-hours">
+        <h4>Hours</h4>
+        <div class="hour-row"><span>Monday – Friday</span><span>7:00 AM – 9:00 PM</span></div>
+        <div class="hour-row"><span>Saturday</span><span>7:00 AM – 10:00 PM</span></div>
+        <div class="hour-row"><span>Sunday</span><span>8:00 AM – 8:00 PM</span></div>
+      </div>
+    </div>
+
+    <div class="appt-form reveal">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="f-name">First Name</label>
+          <input type="text" id="f-name" placeholder="Your name" autocomplete="given-name">
+        </div>
+        <div class="form-group">
+          <label for="f-lname">Last Name</label>
+          <input type="text" id="f-lname" placeholder="Last name" autocomplete="family-name">
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="f-email">Email</label>
+        <input type="email" id="f-email" placeholder="your@email.com" autocomplete="email">
+      </div>
+
+      <div class="form-group">
+        <label for="f-phone">Phone</label>
+        <input type="tel" id="f-phone" placeholder="+1 (416) 000-0000" autocomplete="tel">
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="f-date">Date</label>
+          <input type="date" id="f-date">
+        </div>
+        <div class="form-group">
+          <label for="f-time">Time</label>
+          <select id="f-time">
+            <option value="">Select time</option>
+            <option>7:00 AM</option><option>7:30 AM</option>
+            <option>8:00 AM</option><option>8:30 AM</option>
+            <option>9:00 AM</option><option>9:30 AM</option>
+            <option>10:00 AM</option><option>10:30 AM</option>
+            <option>11:00 AM</option><option>11:30 AM</option>
+            <option>12:00 PM</option><option>12:30 PM</option>
+            <option>1:00 PM</option><option>1:30 PM</option>
+            <option>2:00 PM</option><option>2:30 PM</option>
+            <option>3:00 PM</option><option>3:30 PM</option>
+            <option>4:00 PM</option><option>4:30 PM</option>
+            <option>5:00 PM</option><option>5:30 PM</option>
+            <option>6:00 PM</option><option>6:30 PM</option>
+            <option>7:00 PM</option><option>7:30 PM</option>
+            <option>8:00 PM</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="f-guests">Guests</label>
+          <select id="f-guests">
+            <option>1 guest</option><option>2 guests</option>
+            <option>3 guests</option><option>4 guests</option>
+            <option>5 guests</option><option>6+ guests</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="f-occasion">Occasion</label>
+          <select id="f-occasion">
+            <option value="">None</option>
+            <option>Birthday</option><option>Anniversary</option>
+            <option>Business</option><option>Date</option><option>Other</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="f-notes">Special Requests</label>
+        <textarea id="f-notes" placeholder="Any dietary needs, arrangements, or notes…"></textarea>
+      </div>
+
+      <button class="btn-appt" onclick="submitAppt()">Confirm Reservation</button>
+
+      <div class="success-msg" id="success-msg">
+        ✓ &nbsp;Your reservation has been received. We'll see you soon!
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     ADMIN GATE (hidden — triple-click "2025" in footer)
+══════════════════════════════════════ -->
+<div id="admin-gate" style="display:none;">
+
+  <!-- Lock screen -->
+  <div id="admin-lock" class="admin-lock-overlay">
+    <p class="section-label" style="justify-content:center;">Staff Access</p>
+    <h2 class="admin-lock-title">Admin Panel</h2>
+    <div class="divider-center"></div>
+    <p class="admin-lock-sub">Enter the staff password to access the photo editor.</p>
+    <div class="admin-lock-controls">
+      <input type="password" id="admin-pw-input" placeholder="Password"
+        onkeydown="if(event.key==='Enter') checkAdminPw()">
+      <button onclick="checkAdminPw()" class="btn-primary">Unlock</button>
+    </div>
+    <p id="pw-error" class="error-text">Incorrect password. Please try again.</p>
+  </div>
+
+  <!-- Panel -->
+  <section id="admin" style="display:none;">
+    <div class="admin-header">
+      <div>
+        <p class="section-label">Staff only</p>
+        <h2 class="section-title">Admin Panel</h2>
+      </div>
+      <div class="admin-header-actions">
+        <span class="admin-badge">Admin</span>
+        <button onclick="lockAdmin()" class="btn-ghost-small">Lock &amp; Exit</button>
+      </div>
+    </div>
+
+    <!-- ── SECTION 1: Add New Item ── -->
+    <div class="admin-section-title">
+      Add New Item
+      <span class="admin-section-sub">New items appear immediately on the menu</span>
+    </div>
+    <div class="admin-add-form" id="admin-add-form">
+      <div class="admin-add-row">
+        <div class="admin-field-group">
+          <label class="admin-field-label">Category</label>
+          <select class="admin-field-input" id="new-category">
+            <option value="coffee">Coffee &amp; Drinks</option>
+            <option value="food">Food</option>
+            <option value="pastries">Pastries</option>
+            <option value="specials">Specials</option>
+          </select>
+        </div>
+        <div class="admin-field-group">
+          <label class="admin-field-label">Item Name</label>
+          <input class="admin-field-input" type="text" id="new-name" placeholder="e.g. Oat Milk Latte">
+        </div>
+        <div class="admin-field-group">
+          <label class="admin-field-label">Price (CAD)</label>
+          <input class="admin-field-input admin-price-input" type="text" id="new-price" placeholder="e.g. $7.50">
+        </div>
+      </div>
+      <div class="admin-field-group">
+        <label class="admin-field-label">Description</label>
+        <input class="admin-field-input" type="text" id="new-desc" placeholder="Short description of the item">
+      </div>
+      <div class="admin-add-actions">
+        <button class="admin-add-btn" onclick="addMenuItem()">Add to Menu</button>
+        <span class="admin-add-feedback" id="add-feedback"></span>
+      </div>
+    </div>
+
+    <!-- ── SECTION 2: Edit Existing Items ── -->
+    <div class="admin-section-title" style="margin-top: 3rem;">
+      Edit Menu Items
+      <span class="admin-section-sub">Changes reflect live on the menu instantly</span>
+    </div>
+    <div id="admin-menu-editor"></div>
+
+    <!-- ── SECTION 3: Photo Manager ── -->
+    <div class="admin-section-title" style="margin-top: 3.5rem;">
+      Photo Manager
+      <span class="admin-section-sub">Upload or replace photos for menu items and sections</span>
+    </div>
+    <div class="admin-grid" id="admin-grid"></div>
+
+    <button class="admin-save-btn" onclick="adminSave()">Save All Changes</button>
+    <div class="success-msg" id="admin-success"></div>
+  </section>
+
+</div>
+
+
+<!-- ══════════════════════════════════════
+     FOOTER (expanded — from Kusina)
+══════════════════════════════════════ -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+
+      <!-- Brand col -->
+    <div class="footer-brand-col">
+  <div class="foot-brand">Homlpei Café</div>
+  <p class="foot-tagline">"Where every cup tells a story."</p>
+  <div class="footer-socials">
+    <a href="https://www.instagram.com/holmpeicafe/" class="social-btn" target="_blank" rel="noopener noreferrer">📷 Instagram</a>
+  </div>
+</div>
+      <!-- Quick links -->
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#menu">Our Menu</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#appointment">Reservations</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="footer-col">
+        <h4>Visit Us</h4>
+        <ul>
+          <li>📍 122 Dundas Street West</li>
+          <li>&nbsp;&nbsp;&nbsp;&nbsp;Toronto, ON · Canada</li>
+          <li>⏰ Mon–Fri: 7AM–9PM</li>
+          <li>⏰ Sat: 7AM–10PM · Sun: 8AM–8PM</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>
+        © 2025 Homlpei Café &nbsp;·&nbsp;
+        <a href="#appointment">Reservations</a> &nbsp;·&nbsp;
+        <a href="#menu">Menu</a>
+        &nbsp;<span id="admin-trigger" onclick="triggerCount()"
+          style="cursor:default;user-select:none;color:inherit;">2025</span>
+      </p>
+      <!-- Ghost brand text -->
+      <div class="foot-ghost">HOLMFEI</div>
+    </div>
+  </div>
+</footer>
+
+
+<script src="script.js"></script>
+
+<script>
+/* ── SPLASH ENTER ── */
+function enterSite() {
+  const loader = document.getElementById('page-loader');
+  const btn    = document.getElementById('splash-enter-btn');
+
+  btn.classList.add('splash-btn-clicked');
+
+  setTimeout(() => {
+    loader.classList.add('splash-out');
+    setTimeout(() => {
+      loader.remove(); // fully remove from DOM so :has() scroll lock releases
+    }, 900);
+  }, 200);
+}
+</script>
+</body>
+</html>
